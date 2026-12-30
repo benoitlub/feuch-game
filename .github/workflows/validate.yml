@@ -13,5 +13,6 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - run: node --test tests/lobby.test.mjs
       - run: npm run typecheck
       - run: npx wrangler deploy --dry-run --outdir dist
